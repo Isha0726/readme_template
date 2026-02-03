@@ -11,7 +11,7 @@ I am a passionate student developer currently learning **Web Development** at **
 - 🌱 I’m currently learning **c, Python**
 - 👯 I’m looking to collaborate on **Open Source Projects**
 - 💬 Ask me about **Anything! I'm happy to help**
-- ⚡ Fun fact: **I love debugging until midnight!**e
+- ⚡ Fun fact: **I love winter!**e
 - 👨‍🏫 Mentored by: [Saroj Adhikari](https://github.com/adhikarisaroj795)
 
 ---
